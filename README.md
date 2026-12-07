@@ -1,11 +1,13 @@
 # Fork differences
 
 As of the merge of 1Password/passkey-rs `d619c62`, this fork matches upstream features.
-The CI workflow differs slightly for Bitwarden org rules.
+The CI workflow differs slightly for Bitwarden org rules, and the fork requires a newer
+tokio than upstream declares for the APIs upstream uses.
 
 |  commit  | Upstream PR | description |
 |  ------  | ----------- | ----------- |
 | 95078ffd | none        | CI lints    |
+| fb9e5037 | none        | Require tokio >= 1.53.3 for `AsyncFd::register_with_interest` |
 # Passkey-rs by 1Password
 
 [![github]](https://github.com/1Password/passkey-rs/tree/main/passkey/)
